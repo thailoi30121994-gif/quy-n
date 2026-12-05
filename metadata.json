@@ -1,0 +1,6 @@
+{
+  "name": "Tin Học Vui — Ôn Tập Tin Học Tiểu Học",
+  "description": "Ứng dụng ôn tập trắc nghiệm môn Tin học Tiểu học (Lớp 3, 4, 5 — GDPT 2018) tối ưu cho máy chiếu lớp học và tích hợp tạo đề tự động bằng Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
